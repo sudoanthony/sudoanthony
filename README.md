@@ -1,6 +1,7 @@
 <!-- Hello everyone :) -->
 
 ### Anthony Sciuto 
+HTB CJCA Certified
 
 I like to do boxes and CTFs, then write up the **why** on each bug that exists: root cause, detection, and the fix.
 Just creating a growing learning resource for myself and others. When I'm not doing machines or CTFs, I'm studying and refining my notes. 
@@ -14,7 +15,7 @@ I also hold an N3/N2 level of Japanese so feel free to collaborate on Cybersecur
 #### HTB/THM Box and CTF Write-ups, Vulnerability, Tooling, and Open Source Contributions
 **→ Full site with all writeups: [sudoanthony.github.io](https://sudoanthony.github.io)**
 
-- Focus right now: [ HTB CJCA / Cybersecurity Technology B.S. Preparation ]
+- Focus right now: [ Cybersecurity Technology B.S. Preparation ]
 - Working toward: [ Penetration Tester / Cybersecurity Guru / Healthcare / N2 JLPT ]
 
 📫 [ Anhmi@duck.com ] 
