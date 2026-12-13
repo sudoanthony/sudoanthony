@@ -15,8 +15,9 @@ I also hold an N3/N2 level of Japanese so feel free to collaborate on Cybersecur
 #### HTB/THM Box and CTF Write-ups, Vulnerability, Tooling, and Open Source Contributions
 **→ Full site with all writeups: [sudoanthony.github.io](https://sudoanthony.github.io)**
 
-- Focus right now: [ Cybersecurity Technology B.S. Preparation ]
+- Focus right now: [ Cybersecurity Technology B.S. Preparation | Cybersecurity Tooling]
 - Working toward: [ Penetration Tester / Cybersecurity Guru / Healthcare / N2 JLPT ]
+- Hobbies: [ Art, Animation, Gym, Japanese, Game Design, and more! ]
 
 📫 [ Anhmi@duck.com ] 
 - LinkedIn [ anthonyvincentsciuto@linkedin.com ] 
