@@ -1,7 +1,7 @@
 <!-- Hello everyone :) -->
 
 ### Anthony Sciuto 
-HTB CJCA Certified
+- HackTheBox Certified Junior Cybersecurity Analyst (CJCA)
 
 I like to do boxes and CTFs, then write up the **why** on each bug that exists: root cause, detection, and the fix.
 Just creating a growing learning resource for myself and others. When I'm not doing machines or CTFs, I'm studying and refining my notes. 
